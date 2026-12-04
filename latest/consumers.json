@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T02:27:22.235Z",
-  "scan_date": "2026-12-03",
+  "generated_at": "2026-12-04T04:24:38.996Z",
+  "scan_date": "2026-12-04",
   "rows": [
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "consumer": "adam-m-holloway/team-a",
       "team": "team-a",
       "channel": "latest",
@@ -17,7 +17,7 @@
       "status": "active"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "consumer": "adam-m-holloway/team-a",
       "team": "team-a",
       "channel": "latest",
@@ -31,7 +31,7 @@
       "status": "active"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "consumer": "adam-m-holloway/team-b",
       "team": "team-b",
       "channel": "stable",
@@ -45,7 +45,7 @@
       "status": "active"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "consumer": "adam-m-holloway/team-b",
       "team": "team-b",
       "channel": "stable",
