@@ -57,7 +57,7 @@ jobs:
           jq -n --arg title "$PR_TITLE" --argjson labels "$PR_LABELS" \
             --arg baseRef "$PR_BASE_REF" --arg headRef "$PR_HEAD_REF" \
             '{title: $title, labels: $labels, baseRef: $baseRef, headRef: $headRef}' > pr.json
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           package-manager-cache: false
@@ -167,7 +167,7 @@ jobs:
           jq -n --arg title "$PR_TITLE" --argjson labels "$PR_LABELS" \
             --arg baseRef "$PR_BASE_REF" --arg headRef "$PR_HEAD_REF" \
             '{title: $title, labels: $labels, baseRef: $baseRef, headRef: $headRef}' > pr.json
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           package-manager-cache: false
@@ -194,7 +194,7 @@ jobs:
         run: |
           "$RUNNER_TEMP/bin/gitleaks" dir pr --config base/.gitleaks.toml --no-banner --redact
       - if: ${{ !cancelled() }}
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: ${{ env.UV_VERSION }}
           enable-cache: false
@@ -266,7 +266,7 @@ jobs:
           files=(pr/.github/workflows/*.yml pr/.github/workflows/*.yaml)
           if [ ${#files[@]} -eq 0 ]; then echo "no workflows in PR"; exit 0; fi
           "$RUNNER_TEMP/bin/actionlint" -no-color -config-file base/.github/actionlint.yaml "${files[@]}"
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: ${{ env.UV_VERSION }}
           enable-cache: false
@@ -287,7 +287,7 @@ jobs:
           ref: ${{ github.event.pull_request.base.sha }}
           path: base
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
           package-manager-cache: false
