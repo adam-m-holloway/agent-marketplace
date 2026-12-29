@@ -2,7 +2,7 @@
 
 > Committed intent per repo (from .claude/settings.json), not what each laptop has installed.
 
-Generated 2026-12-28T11:39:49.092Z. "Since" = first committed to settings.
+Generated 2026-12-29T11:08:48.687Z. "Since" = first committed to settings.
 
 ## adr-helper
 
